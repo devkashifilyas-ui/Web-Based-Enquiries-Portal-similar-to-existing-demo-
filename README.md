@@ -120,9 +120,3 @@ Possible upgrades:
 -   Role-based access control
 -   CRM integrations
 -   Analytics dashboard
-
-------------------------------------------------------------------------
-
-## 📄 License
-
-This demo project is provided for demonstration and portfolio purposes.
